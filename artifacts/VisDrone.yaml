@@ -1,0 +1,15 @@
+path: C:\Users\DEll\.cache\kagglehub\datasets\banuprasadb\visdrone-dataset\versions\1\VisDrone_Dataset
+train: C:\Users\DEll\.cache\kagglehub\datasets\banuprasadb\visdrone-dataset\versions\1\VisDrone_Dataset\VisDrone2019-DET-train\images
+val: C:\Users\DEll\.cache\kagglehub\datasets\banuprasadb\visdrone-dataset\versions\1\VisDrone_Dataset\VisDrone2019-DET-val\images
+nc: 10
+names:
+- Pedestrian
+- People
+- Bicycle
+- Car
+- Van
+- Truck
+- Tricycle
+- Awning-tricycle
+- Bus
+- Motor
